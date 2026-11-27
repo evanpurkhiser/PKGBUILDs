@@ -1,7 +1,7 @@
 # Maintainer: Evan Purkhiser <agent-auth.aur@evanpurkhiser.com>
 
 pkgname=agent-auth
-pkgver=0.3.0
+pkgver=0.3.1
 pkgrel=1
 pkgdesc="Context-aware routing and authorization for SSH agent requests"
 arch=('any')
@@ -11,7 +11,7 @@ depends=('openssh' 'python' 'tailscale')
 makedepends=('python-build' 'python-installer' 'python-setuptools' 'python-wheel')
 checkdepends=()
 source=("${pkgname}-${pkgver}.tar.gz::${url}/archive/refs/tags/v${pkgver}.tar.gz")
-sha256sums=('a5b3b37211e89e58022465cfa376227ac7f7f0ed7050ffcae5cfea120d627335')
+sha256sums=('26c517f49d2c53f959b7944fc37606a69667d4a9025a1f51dee850db3f074b2b')
 
 build() {
 	cd "${srcdir}/${pkgname}-${pkgver}"
