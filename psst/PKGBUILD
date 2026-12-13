@@ -1,7 +1,7 @@
 # Maintainer: Evan Purkhiser <psst.aur@evanpurkhiser.com>
 
 pkgname=psst
-pkgver=0.5.0
+pkgver=0.5.1
 pkgrel=1
 pkgdesc="Short-lived local sessions for 1Password item-sharing links"
 arch=('x86_64' 'aarch64')
@@ -12,8 +12,8 @@ makedepends=('cargo')
 options=('!lto')
 source=("${pkgname}-${pkgver}.tar.gz::${url}/archive/refs/tags/v${pkgver}.tar.gz"
 	"${pkgname}-chrome-extension-${pkgver}.crx::${url}/releases/download/v${pkgver}/psst-chrome-extension.crx")
-sha256sums=('89c4b60b4961bb47b3142dbd5de71033feffc9f4860b2f1b4db28d8730385650'
-	'69acbebaff5a0e0bc479961eedf174bc3c74dc862276ea5c3cb825cef9799862')
+sha256sums=('9e9838b227f8a17c19a8a61f89fa3ecfe89e71c8dba7c3a619f09b15f00d7627'
+	'8b675c8425b9ac83191ed297765d84b1a09e21d3fdc777ad214a7aded8a4c520')
 
 build() {
 	cd "${srcdir}/${pkgname}-${pkgver}"
